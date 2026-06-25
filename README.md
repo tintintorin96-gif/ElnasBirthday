@@ -42,8 +42,9 @@ This app is configured for static export to GitHub Pages at:
 ### One-time setup
 
 1. Push this repo to GitHub (`main` branch).
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+2. Go to [Settings → Pages](https://github.com/tintintorin96-gif/ElnasBirthday/settings/pages).
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. Choose branch **`gh-pages`**, folder **`/ (root)`**, then click **Save**.
 
 ### Deploy
 
@@ -51,7 +52,7 @@ Every push to `main` triggers the workflow in [`.github/workflows/deploy.yml`](.
 
 1. Runs `npm ci` and `npm run build` (static export to `out/`)
 2. Copies `index.html` to `404.html` for SPA-style routing
-3. Deploys the `out/` folder to GitHub Pages
+3. Pushes the `out/` folder to the `gh-pages` branch (served by GitHub Pages)
 
 ### Notes
 
